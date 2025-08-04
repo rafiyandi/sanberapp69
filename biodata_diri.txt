@@ -6,3 +6,5 @@ Domisili : Jakarta Barat
 
 
 Produk yang ditambahkan : Baju, Buku
+
+Fitur Produk : Baju, Buku, Makanan, Minuman
